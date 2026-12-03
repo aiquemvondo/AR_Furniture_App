@@ -19,6 +19,16 @@ class DetailScreen extends StatelessWidget {
         autoRotate: true,
         cameraControls: true,
         backgroundColor: const Color(0xFFEEEEEE),
+        innerModelViewerHtml: '''
+          <button slot="ar-button"
+            style="position:absolute; top:16px; left:50%;
+                   transform:translateX(-50%);
+                   background:#6750A4; color:white; border:none;
+                   border-radius:24px; padding:12px 24px;
+                   font-size:16px;">
+            View in your room
+          </button>
+        ''',
       ),
     );
   }
