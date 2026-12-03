@@ -8,6 +8,8 @@ A Flutter **web** app that shows home decor furniture in 3D and lets you place i
 - Developed in WSL (Ubuntu) on Windows, with no Mac required
 - AR runs through Apple's **Quick Look** in **Safari** on iPhone
 
+**Live demo (open on an iPhone, in Safari):** https://your-name.netlify.app
+
 ## How it works
 
 ```
